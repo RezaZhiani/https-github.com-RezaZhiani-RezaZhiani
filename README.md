@@ -1,68 +1,46 @@
-::: {align="center"}
-# \< code \> meets \< design \>
+<div align="center">
 
-### Reza Zhiani / Front-End Developer
-:::
+![Header](https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:6366f1&height=250&section=header&text=Reza%20Zhiani&fontSize=60&fontColor=ffffff&animation=fadeIn)
 
-``` javascript
-const developer = {
-  name: "Reza Zhiani",
-  role: "Front-End Developer",
-  values: ["clarity", "creativity", "accessibility"],
-  focus: "Modern web interfaces"
-};
+<h1>Hi, I'm Reza Zhiani</h1>
 
-const build = (idea) => design(idea).develop().refine();
-```
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=6366F1&center=true&vCenter=true&width=500&lines=Frontend+Developer;Building+Modern+Websites;Creating+Beautiful+Interfaces;Always+Learning" />
 
-### 01 --- THE LANGUAGE OF THE WEB
+<br/>
 
-```{=html}
-<p align="center">
-```
-`<img src="https://skillicons.dev/icons?i=html,css,js,ts&theme=dark" alt="Web languages" />`{=html}
-```{=html}
+<h2>Frontend Developer</h2>
+
+<p>
+Passionate about building modern, responsive and
+user-friendly web interfaces.
 </p>
-```
-``` text
-HTML       → structure
-CSS        → visual language
-JavaScript → interaction
-TypeScript → maintainability
-```
 
-### 02 --- THE CREATIVE STACK
+---
 
-```{=html}
-<p align="center">
-```
-`<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind&theme=dark" alt="Creative stack" />`{=html}
-```{=html}
-</p>
-```
-### 03 --- THE WORKFLOW
+<h2>Tech Stack</h2>
 
-```{=html}
-<p align="center">
-```
-`<img src="https://skillicons.dev/icons?i=figma,vscode,git,github&theme=dark" alt="Workflow tools" />`{=html}
-```{=html}
-</p>
-```
-### 04 --- THE OUTPUT
+<h3>Frontend Technologies</h3>
 
--   Responsive interfaces
--   Reusable components
--   Thoughtful user experiences
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs" />
 
-``` javascript
-// Less noise. Better experiences.
-```
+<br/><br/>
 
-```{=html}
-<p align="center">
-```
-`<sub>`{=html}REZA ZHIANI · DESIGN × ENGINEERING`</sub>`{=html}
-```{=html}
-</p>
-```
+<img src="https://skillicons.dev/icons?i=tailwind,sass,vite" />
+
+<h3>Tools & Technologies</h3>
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,figma" />
+
+<br/><br/>
+
+---
+
+<h2>My Coding Philosophy</h2>
+
+<i>Clean Code • Modern Design • Better User Experience</i>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:6366f1&height=120&section=footer" />
+
+</div>
