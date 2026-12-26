@@ -1,54 +1,68 @@
 ::: {align="center"}
-# REZA ZHIANI ⚡
+# \< code \> meets \< design \>
 
-### FRONT-END DEVELOPER
-
-`DESIGN` · `DEVELOP` · `REFINE`
+### Reza Zhiani / Front-End Developer
 :::
 
-  -----------------------------------------------------------------------
-  PROFILE                             FOCUS
-  ----------------------------------- -----------------------------------
-  **RZ.**                             **Modern web interfaces**
+``` javascript
+const developer = {
+  name: "Reza Zhiani",
+  role: "Front-End Developer",
+  values: ["clarity", "creativity", "accessibility"],
+  focus: "Modern web interfaces"
+};
 
-  Building thoughtful digital         Responsive · Accessible ·
-  experiences.                        Maintainable
-  -----------------------------------------------------------------------
+const build = (idea) => design(idea).develop().refine();
+```
 
-  ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-  CORE STACK                                                                                         CREATIVE TOOLKIT
-  -------------------------------------------------------------------------------------------------- ------------------------------------------------------------------------------------------------------
-  `<img src="https://skillicons.dev/icons?i=html,css,js,ts&theme=dark" alt="Core stack" />`{=html}   `<img src="https://skillicons.dev/icons?i=git,github,vscode,figma&theme=dark" alt="Tools" />`{=html}
-
-  HTML · CSS · JS · TS                                                                               Git · GitHub · VS Code · Figma
-  ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-
-### ▰ FRAMEWORKS & STYLING
+### 01 --- THE LANGUAGE OF THE WEB
 
 ```{=html}
 <p align="center">
 ```
-`<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind&theme=dark" alt="Framework icons" />`{=html}
+`<img src="https://skillicons.dev/icons?i=html,css,js,ts&theme=dark" alt="Web languages" />`{=html}
 ```{=html}
 </p>
 ```
-  CURRENT DIRECTION                 CREATIVE PRINCIPLE
-  --------------------------------- -------------------------------
-  Exploring interface development   **Less noise. More clarity.**
+``` text
+HTML       → structure
+CSS        → visual language
+JavaScript → interaction
+TypeScript → maintainability
+```
 
-### ▰ PROJECTS
-
-  01                   02
-  -------------------- --------------------
-  **Your project**     **Your project**
-  Add a project link   Add a project link
-
-------------------------------------------------------------------------
+### 02 --- THE CREATIVE STACK
 
 ```{=html}
 <p align="center">
 ```
-`<sub>`{=html}RZ. · BUILT FOR THE WEB`</sub>`{=html}
+`<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind&theme=dark" alt="Creative stack" />`{=html}
+```{=html}
+</p>
+```
+### 03 --- THE WORKFLOW
+
+```{=html}
+<p align="center">
+```
+`<img src="https://skillicons.dev/icons?i=figma,vscode,git,github&theme=dark" alt="Workflow tools" />`{=html}
+```{=html}
+</p>
+```
+### 04 --- THE OUTPUT
+
+-   Responsive interfaces
+-   Reusable components
+-   Thoughtful user experiences
+
+``` javascript
+// Less noise. Better experiences.
+```
+
+```{=html}
+<p align="center">
+```
+`<sub>`{=html}REZA ZHIANI · DESIGN × ENGINEERING`</sub>`{=html}
 ```{=html}
 </p>
 ```
