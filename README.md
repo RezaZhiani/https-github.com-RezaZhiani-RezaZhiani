@@ -1,55 +1,54 @@
 ::: {align="center"}
-# ▣ DEVELOPER OS
+# REZA ZHIANI ⚡
 
-`RZ / workspace` · `v1.0`
+### FRONT-END DEVELOPER
+
+`DESIGN` · `DEVELOP` · `REFINE`
 :::
 
-``` text
-reza@github:~$ whoami
-Reza Zhiani — Front-End Developer
+  -----------------------------------------------------------------------
+  PROFILE                             FOCUS
+  ----------------------------------- -----------------------------------
+  **RZ.**                             **Modern web interfaces**
 
-reza@github:~$ cat mission.txt
-Build responsive and accessible web experiences.
+  Building thoughtful digital         Responsive · Accessible ·
+  experiences.                        Maintainable
+  -----------------------------------------------------------------------
 
-reza@github:~$ ls skills/
-html/  css/  javascript/  typescript/
-react/ nextjs/ tailwind/
-```
+  ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  CORE STACK                                                                                         CREATIVE TOOLKIT
+  -------------------------------------------------------------------------------------------------- ------------------------------------------------------------------------------------------------------
+  `<img src="https://skillicons.dev/icons?i=html,css,js,ts&theme=dark" alt="Core stack" />`{=html}   `<img src="https://skillicons.dev/icons?i=git,github,vscode,figma&theme=dark" alt="Tools" />`{=html}
 
-### \[01\] / SYSTEM MODULES
+  HTML · CSS · JS · TS                                                                               Git · GitHub · VS Code · Figma
+  ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+### ▰ FRAMEWORKS & STYLING
 
 ```{=html}
 <p align="center">
 ```
-`<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind&theme=dark" alt="Frontend icons" />`{=html}
+`<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind&theme=dark" alt="Framework icons" />`{=html}
 ```{=html}
 </p>
 ```
-``` text
-reza@github:~$ cat tools.txt
-Git · GitHub · VS Code · Figma
-```
+  CURRENT DIRECTION                 CREATIVE PRINCIPLE
+  --------------------------------- -------------------------------
+  Exploring interface development   **Less noise. More clarity.**
 
-### \[02\] / WORKSPACE
+### ▰ PROJECTS
 
-  Module         Status    Description
-  -------------- --------- ------------------------
-  `portfolio`    Planned   Personal web portfolio
-  `ui-lab`       Planned   Interface experiments
-  `components`   Planned   Reusable UI components
-
-### \[03\] / PROCESS
-
-``` text
-Discover → Design → Develop → Refine
-```
+  01                   02
+  -------------------- --------------------
+  **Your project**     **Your project**
+  Add a project link   Add a project link
 
 ------------------------------------------------------------------------
 
 ```{=html}
 <p align="center">
 ```
-`<sub>`{=html}SESSION END · REZA ZHIANI`</sub>`{=html}
+`<sub>`{=html}RZ. · BUILT FOR THE WEB`</sub>`{=html}
 ```{=html}
 </p>
 ```
