@@ -45,7 +45,6 @@ I enjoy turning creative ideas into interactive digital interfaces.
 
 ## 📊 GitHub Activity
 
-![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=RezaZhiani&bg_color=0F172A&color=8B5CF6&line=6366F1&point=FFFFFF&area=true&hide_border=true)
 
 <br>
 
