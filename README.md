@@ -1,53 +1,47 @@
 ::: {align="center"}
-`<sub>`{=html}INDEPENDENT WEB CRAFT · DIGITAL EXPERIENCES`</sub>`{=html}
+# ▣ DEVELOPER OS
 
-# REZA ZHIANI.
-
-## Front-End Developer
-
-*Where design meets engineering.*
-
-------------------------------------------------------------------------
+`RZ / workspace` · `v1.0`
 :::
 
-### 01 / ABOUT
+``` text
+reza@github:~$ whoami
+Reza Zhiani — Front-End Developer
 
-Building responsive, accessible and thoughtful web interfaces.
+reza@github:~$ cat mission.txt
+Build responsive and accessible web experiences.
 
-I enjoy translating visual ideas into clean, maintainable interfaces.
+reza@github:~$ ls skills/
+html/  css/  javascript/  typescript/
+react/ nextjs/ tailwind/
+```
 
-### 02 / TECHNOLOGIES
+### \[01\] / SYSTEM MODULES
 
 ```{=html}
 <p align="center">
 ```
-`<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind&theme=dark" alt="Frontend technology icons" />`{=html}
+`<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind&theme=dark" alt="Frontend icons" />`{=html}
 ```{=html}
 </p>
 ```
-```{=html}
-<p align="center">
+``` text
+reza@github:~$ cat tools.txt
+Git · GitHub · VS Code · Figma
 ```
-`<sub>`{=html}HTML · CSS · JavaScript · TypeScript · React · Next.js ·
-Tailwind CSS`</sub>`{=html}
-```{=html}
-</p>
-```
-### 03 / SELECTED WORK
 
-  Project        Description                         Link
-  -------------- ----------------------------------- ----------
-  Your project   Interface / Web application         Add link
-  Your project   Design system / Component library   Add link
+### \[02\] / WORKSPACE
 
-### 04 / TOOLKIT
+  Module         Status    Description
+  -------------- --------- ------------------------
+  `portfolio`    Planned   Personal web portfolio
+  `ui-lab`       Planned   Interface experiments
+  `components`   Planned   Reusable UI components
 
-```{=html}
-<p align="center">
-```
-`<img src="https://skillicons.dev/icons?i=git,github,vscode,figma&theme=dark" alt="Development tools" />`{=html}
-```{=html}
-</p>
+### \[03\] / PROCESS
+
+``` text
+Discover → Design → Develop → Refine
 ```
 
 ------------------------------------------------------------------------
@@ -55,7 +49,7 @@ Tailwind CSS`</sub>`{=html}
 ```{=html}
 <p align="center">
 ```
-`<sub>`{=html}REZA ZHIANI · FRONT-END DEVELOPER`</sub>`{=html}
+`<sub>`{=html}SESSION END · REZA ZHIANI`</sub>`{=html}
 ```{=html}
 </p>
 ```
