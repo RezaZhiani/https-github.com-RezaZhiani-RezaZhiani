@@ -1,0 +1,3 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="110" viewBox="0 0 1000 110">
+<defs><linearGradient id="bg"><stop stop-color="#0b1023"/><stop offset="1" stop-color="#17133a"/></linearGradient><linearGradient id="g"><stop stop-color="#a78bfa"/><stop offset="1" stop-color="#67e8f9"/></linearGradient></defs>
+<rect width="1000" height="110" rx="18" fill="url(#bg)"/><rect x="20" y="15" width="960" height="80" rx="20" fill="#c4b5fd" fill-opacity=".08" stroke="#a78bfa" stroke-opacity=".4"/><path d="M45 25H955" stroke="#fff" stroke-opacity=".15"/><text x="500" y="63" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" letter-spacing="3" fill="url(#g)">KEEP BUILDING. KEEP LEARNING.</text></svg>
