@@ -1,7 +1,6 @@
 <div align="center">
 
 <img src="banner.png" width="100%" alt="Reza Zhiani - Front-End Developer" />
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=600&height=70&lines=FRONT-END+DEVELOPER;Building+Modern+Web+Interfaces;Code+%7C+Design+%7C+Creativity)](https://git.io/typing-svg)
 
 <br>
 
